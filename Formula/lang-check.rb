@@ -1,26 +1,26 @@
 class LangCheck < Formula
   desc "Multilingual prose linter with tree-sitter extraction and pluggable checking engines"
   homepage "https://github.com/KaiErikNiermann/LangCheck"
-  version "0.9.1"
+  version "0.9.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.9.1/language-check-aarch64-apple-darwin.tar.gz"
-      sha256 "4b9fbf59ee95127e21531f6209441c5390e7f7e563f0096f92b052e2aef60e63"
+      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.9.2/language-check-aarch64-apple-darwin.tar.gz"
+      sha256 "ff6ce4bef3af86c245703e499cf48caaa7df0cbe0b0eeed49f54d70851d54223"
     else
-      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.9.1/language-check-x86_64-apple-darwin.tar.gz"
-      sha256 "72e017be05b1e41feaa11b66b9743693e39a8d9cc8e35d8eb86467cb3707f4f7"
+      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.9.2/language-check-x86_64-apple-darwin.tar.gz"
+      sha256 "790220047336d4263a63380f8864abecb4591ff0d2dc66ddc658840ea9a48c41"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.9.1/language-check-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "71f14749e0d2b36879e73f276b84d9820334d21b156e6f5f70d5707d8b1d9152"
+      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.9.2/language-check-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d381f12a33dae2312ec2a89aa314124b42a18020c2585b65b5f5a5f6bc33275f"
     else
-      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.9.1/language-check-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fe8bc3f91e9983c3360159c2a2c708cd3b425a65b56ff5cb8915cb77f95febc4"
+      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.9.2/language-check-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "00a6d88ee5e6cf1215ae6fc881c3d82c5cb61b874b8f4608c0e2140fa9523ba9"
     end
   end
 
