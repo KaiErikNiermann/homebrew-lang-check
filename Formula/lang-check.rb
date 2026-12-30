@@ -1,26 +1,26 @@
 class LangCheck < Formula
   desc "Multilingual prose linter with tree-sitter extraction and pluggable checking engines"
   homepage "https://github.com/KaiErikNiermann/LangCheck"
-  version "0.10.1"
+  version "0.10.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.10.1/language-check-aarch64-apple-darwin.tar.gz"
-      sha256 "a0b20691febf5dd822fda3de18c9b8787f87c9d9ac51a14d5fc77368f5df8549"
+      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.10.2/language-check-aarch64-apple-darwin.tar.gz"
+      sha256 "9101ab8a4d02b71294be05cf456f79893ff1fce10ff8e657b2b33734b08e9629"
     else
-      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.10.1/language-check-x86_64-apple-darwin.tar.gz"
-      sha256 "81ac7d767d6f0612df165a01622bddf81600becce3e942a8d38c01b9e7b637f2"
+      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.10.2/language-check-x86_64-apple-darwin.tar.gz"
+      sha256 "0ba0b51c6c630f63ba18ca85cd0e75a26988c0d328477130c21ffc1307b3c106"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.10.1/language-check-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "21b8ca1c53eb8b979faad7b5c756a08102f0b86c99f3d7fbcba4e17fcda83dbe"
+      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.10.2/language-check-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "99455eecf6020ad3c4b153e56442057539b03d64950cf33d9b786cac9eb57269"
     else
-      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.10.1/language-check-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0337f064d9d5a2fa4b2f4de1f34783de6ddebf385121b4d4f1c819a365fa8e08"
+      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.10.2/language-check-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "20b3d37fc0976d1c2bc429e5d43b6bc173f0573ce495390060f24857364a8cc9"
     end
   end
 
