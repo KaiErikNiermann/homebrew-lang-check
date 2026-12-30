@@ -1,26 +1,26 @@
 class LangCheck < Formula
   desc "Multilingual prose linter with tree-sitter extraction and pluggable checking engines"
   homepage "https://github.com/KaiErikNiermann/LangCheck"
-  version "0.9.5"
+  version "0.10.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.9.5/language-check-aarch64-apple-darwin.tar.gz"
-      sha256 "8c98e5c551dd3297b8a22850a8bd2b0f108b312151ada4364d2af3ec9ca3d4aa"
+      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.10.0/language-check-aarch64-apple-darwin.tar.gz"
+      sha256 "db8eaf8fdd8ed532de36313c47fde3ccbe93b1eff565989d4587694fbd3d3fac"
     else
-      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.9.5/language-check-x86_64-apple-darwin.tar.gz"
-      sha256 "88bb6e7ce03ad1c8ddcbfa578acb91c446cbfbeede9f8224c427b2121951ac46"
+      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.10.0/language-check-x86_64-apple-darwin.tar.gz"
+      sha256 "e4e26651b10413bf15fc668110a4052646c68291f9a04a9cef0c9268fd41b175"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.9.5/language-check-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "54dd57ce7fb214ec7f627d7e1f2c4d00e9ba89d8f1e2b8e75fe4f44dca63f46b"
+      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.10.0/language-check-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c0efe38b4524d67c4ec82b597f66284a121658beae09ed6346df8a5dba74494c"
     else
-      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.9.5/language-check-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "71282ad781ec21820e61c4945f021b463dd331e058471022404fce07ed975f46"
+      url "https://github.com/KaiErikNiermann/LangCheck/releases/download/v0.10.0/language-check-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c2320417b2463aac3cea4133dfa9ec1e8f32f0f2ef986545fd4fe23a57f178d6"
     end
   end
 
